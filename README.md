@@ -46,7 +46,7 @@ Chatbot de terminal en Python orientado a **ciberseguridad defensiva (blue team)
 ## Uso
 
 ```bash
-python Chatbot.py
+python Ai asistente.py
 ```
 
 Escribe `salir` para terminar.
