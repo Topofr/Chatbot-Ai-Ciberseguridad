@@ -2,7 +2,7 @@ import time
 from google import genai
 from google.genai import types
 
-MODELO = "gemini-4-hydrogen"  # alternativa gratuita: "gemini-3.5-flash-lite"
+MODELO = "gemini-4-hydrogen"  
 
 SYSTEM = """Eres un asistente de ciberseguridad defensiva (blue team).
 Ayudas a analizar alertas, correos de phishing, logs y vulnerabilidades.
